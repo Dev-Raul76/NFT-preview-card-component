@@ -1,0 +1,153 @@
+:root{
+    --soft-blue: hsl(215, 51%, 70%);
+    --cyan: hsl(178, 100%, 50%);
+    --very-dark-blue-main-BG: hsl(217, 54%, 11%);
+    --very-dark-blue-card-BG: hsl(216, 50%, 16%);
+    --very-dark-blue-line: hsl(215, 32%, 27%);
+    --white: hsl(0, 0%, 100%);
+    --font-primary: "Outfit", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--very-dark-blue-main-BG);
+    min-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    max-inline-size: 100%;
+    block-size: auto;;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container{
+    background-color: var(--very-dark-blue-card-BG);
+    width: 20.625rem;
+    border-radius: .625rem;
+    padding: 1.5rem;
+    font-family: var(--font-primary);
+    color: var(--white);
+    position: relative;
+}
+
+.backgroud_cyan{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    background-color: var(--cyan);
+    border-radius: .5rem;
+}
+
+.container_img_nft{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.img_nft{
+    border-radius: .625rem;
+}
+
+.backgroud_cyan img{
+    opacity: 0;
+
+}
+
+.backgroud_cyan:hover img{
+    opacity: 1;
+    transition: all 1s;
+}
+
+.hidden{
+    background-color: color-mix(in srgb, var(--cyan), transparent 100%);
+    transition: all .7s;
+}
+
+.hidden:hover{
+    background-color: color-mix(in srgb, var(--cyan), transparent 50%);
+    cursor: pointer;
+}
+
+
+.description_nft h1{
+    color: var(--white);
+    font-weight: 600;
+    margin: 1rem 0 1rem 0;
+}
+
+.description_nft p {
+    color: var(--soft-blue);
+    font-weight: 300;
+    margin: 1rem 0 1rem 0;
+}
+
+.information_nft{
+    border-bottom: 1px solid var(--soft-blue);
+    padding-bottom: 1rem;
+}
+
+.price_nft{
+    font-size: .9rem;
+    font-weight: 600;
+    color: var(--cyan);
+    display: flex;
+    align-items: center;
+}
+.price_nft::before{
+    content: url("/images/icon-ethereum.svg");
+    width: 1rem;
+    height: 1rem;
+    margin-right: .1rem;
+}
+
+.days_nft{
+    color: var(--soft-blue);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.days_nft::before{
+    content: url("/images/icon-clock.svg");
+    width: 1rem;
+    height: 1rem;
+    margin-right: .1rem;
+}
+
+.creation_nft{
+    display: flex;
+    gap: 1rem;
+    padding-top: 1rem;
+    align-items: center;
+}
+
+.image_avatar{
+    width: 2rem;
+    height: 2rem;
+    border: 2px solid var(--white);
+    border-radius: 100%;
+}
+
+.highlight{
+    color: var(--soft-blue);
+}
